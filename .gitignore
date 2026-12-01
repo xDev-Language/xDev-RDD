@@ -1,0 +1,8 @@
+# xDev-RDD
+*.a
+*.dbf
+*.exe
+*.ntx
+lib
+tmp
+.vscode
